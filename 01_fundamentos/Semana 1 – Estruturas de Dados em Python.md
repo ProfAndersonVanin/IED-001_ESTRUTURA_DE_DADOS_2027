@@ -1,7 +1,5 @@
 # Semana 1 – Estruturas de Dados em Python
 
-Nov 23, 2026 · @Anderson Vanin
-
 Apresentação da disciplina e revisão de Python, preparando a base para TAD, recursão e estruturas encadeadas nas próximas semanas.
 
 ## Objetivos de aprendizagem
@@ -17,25 +15,7 @@ Ao final da semana, o aluno deverá ser capaz de:
 
 **Pré-requisito:** lógica de programação (algoritmos, variáveis, decisão e repetição) em qualquer linguagem.
 
-## Roteiro da aula
-
-Roteiro para um encontro de 4 aulas de 50 minutos (200 min). Se a carga semanal for diferente, as Partes 4 e 5 podem ser divididas em dois encontros.
-
-| Tempo | Bloco | Atividade |
-| --- | --- | --- |
-| 0–30 min | Parte 1 | Apresentação da disciplina e dinâmica de abertura |
-| 30–50 min | Parte 2 | Configuração do ambiente: abrir o primeiro notebook |
-| 50–85 min | Parte 3 | Variáveis, tipos, entrada e saída, operadores (demonstração + exercícios 1 e 2) |
-| 85–95 min | — | Intervalo |
-| 95–140 min | Parte 4 | Condicionais e laços (demonstração + exercícios 3 a 5) |
-| 140–185 min | Parte 5 | Funções e listas (demonstração + exercícios 6 a 8) |
-| 185–200 min | Fechamento | Correção comentada, tarefa para casa e prévia da semana 2 |
-
-**Material do professor:** notebook `semana01_revisao_python.ipynb` com as seções desta página (teoria curta, código de exemplo e células vazias para os exercícios), compartilhado em modo leitura para os alunos salvarem uma cópia.
-
 ## Parte 1 – Apresentação da disciplina (30 min)
-
-**Abertura com uma pergunta (5 min).** "Como o Google encontra um resultado entre bilhões de páginas em menos de 1 segundo? Como o botão Desfazer do Word sabe o que você fez por último?" A resposta é: escolhendo a estrutura de dados certa. Usar essa pergunta para definir o termo.
 
 **O que é estrutura de dados.** É a forma de organizar dados na memória para que as operações necessárias (inserir, remover, buscar, ordenar) sejam feitas de modo eficiente. Exemplos do cotidiano:
 
@@ -47,11 +27,11 @@ Roteiro para um encontro de 4 aulas de 50 minutos (200 min). Se a carga semanal 
 | Tabela hash | Índice remissivo de um livro | `dict` do Python, cache, banco de dados |
 | Árvore | Árvore genealógica, organograma | Pastas do sistema, busca rápida |
 
-**Ementa e objetivo.** Ler o objetivo oficial e destacar a ideia central: *escolher a estrutura mais adequada a cada aplicação e implementá-la*.
+**Ementa e objetivo.** A ideia central: *escolher a estrutura mais adequada a cada aplicação e implementá-la*.
 
-**Cronograma.** Mostrar as 7 unidades e as 20 semanas, com as duas avaliações (semanas 8 e 19).
+**Cronograma.** 
 
-**Avaliação.** Apresentar os critérios (ajustar aos pesos da instituição):
+**Avaliação.** Apresentar os critérios:
 
 - Listas de exercícios em notebook, uma por unidade
 - Avaliação 1 (semana 8) e Avaliação 2 / projeto final (semana 19)
@@ -128,7 +108,7 @@ print(17 // 5, 17 % 5)   # 3 2
 meio = (0 + 9) // 2      # 4 — fórmula do meio na busca binária
 ```
 
-## Parte 4 – Condicionais e laços (45 min)
+## Parte 4 – Condicionais e laços
 
 **Condicionais.** Indentação de 4 espaços define o bloco; `elif` evita `if` aninhados.
 
@@ -174,7 +154,7 @@ for n in numeros:
 
 **Ponte com a disciplina:** contar quantas voltas o laço deu é o primeiro passo para medir o custo de um algoritmo (Big-O, semana 2).
 
-## Parte 5 – Funções e listas (45 min)
+## Parte 5 – Funções e listas
 
 **Funções.** Uma função recebe parâmetros, executa um bloco e devolve um valor com `return`. Mostrar a diferença entre `return` (devolve) e `print` (só exibe), um erro muito comum.
 
@@ -229,77 +209,6 @@ Colar este código em [pythontutor.com](https://pythontutor.com) e mostrar as du
 | 7 | 5 | Criar a função `maior(lista)` que retorna o maior valor **sem usar `max()`**. |
 | 8 | 5 | Criar a função `inverter(lista)` que retorna uma nova lista invertida **sem usar `reverse()` nem `[::-1]`**. |
 
-**Gabarito (para o professor)**
-
-```python
-# 1
-nome = input("Nome: ")
-peso = float(input("Peso (kg): "))
-altura = float(input("Altura (m): "))
-print(f"{nome}, seu IMC é {peso / altura ** 2:.2f}")
-
-# 2
-total = int(input("Segundos: "))
-h = total // 3600
-m = (total % 3600) // 60
-s = total % 60
-print(f"{h}:{m:02d}:{s:02d}")
-
-# 3
-n = int(input("Número: "))
-if n > 0:
-    sinal = "positivo"
-elif n < 0:
-    sinal = "negativo"
-else:
-    sinal = "zero"
-paridade = "par" if n % 2 == 0 else "ímpar"
-print(sinal, paridade)
-
-# 4
-n = int(input("Número: "))
-for i in range(1, 11):
-    print(f"{n} x {i} = {n * i}")
-
-# 5
-soma = 0
-qtd = 0
-num = int(input("Número (0 para sair): "))
-while num != 0:
-    soma += num
-    qtd += 1
-    num = int(input("Número (0 para sair): "))
-print(f"Soma: {soma} | Quantidade: {qtd}")
-
-# 6
-def eh_primo(n):
-    if n < 2:
-        return False
-    for d in range(2, int(n ** 0.5) + 1):
-        if n % d == 0:
-            return False
-    return True
-
-# 7
-def maior(lista):
-    m = lista[0]
-    for x in lista:
-        if x > m:
-            m = x
-    return m
-
-# 8
-def inverter(lista):
-    nova = []
-    for i in range(len(lista) - 1, -1, -1):
-        nova.append(lista[i])
-    return nova
-
-print(eh_primo(17), maior([3, 9, 2]), inverter([1, 2, 3]))  # True 9 [3, 2, 1]
-```
-
-**Pontos de atenção na correção:** no 6, discutir por que testar até a raiz quadrada basta (primeiro contato com eficiência); no 7, o que acontece com lista vazia (`IndexError`), gancho para tratamento de casos-limite; no 8, contar quantas operações o laço faz para uma lista de *n* itens.
-
 ## Tarefa para casa e conexão com a semana 2
 
 **Tarefa (entrega no notebook, até a próxima aula):**
@@ -309,5 +218,3 @@ print(eh_primo(17), maior([3, 9, 2]), inverter([1, 2, 3]))  # True 9 [3, 2, 1]
 3. **Reflexão (2 a 3 linhas, em célula de texto):** se a agenda tivesse 1 milhão de nomes, qual das funções você acha que ficaria mais lenta? Por quê?
 
 **Critérios de correção:** código executa sem erro; uso correto de funções com `return`; menu trata opção inválida; reflexão coerente.
-
-**Conexão com a semana 2.** A mini-agenda já é, sem os alunos perceberem, um Tipo Abstrato de Dados: um conjunto de dados mais as operações que o manipulam. Na semana 2 ela será transformada em uma **classe `Agenda`** com atributos encapsulados, e a pergunta da reflexão abrirá o estudo de complexidade (Big-O), com medições usando `timeit`.
