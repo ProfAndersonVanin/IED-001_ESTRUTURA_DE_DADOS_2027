@@ -10,9 +10,9 @@
 | --- | --- |
 | **Disciplina** | Estruturas de Dados |
 | **Professor** | Prof. Anderson Silva Vanin |
-| **Instituição / Curso** | _a preencher_ |
-| **Semestre letivo** | _a preencher_ |
-| **Carga horária** | _a preencher_ (20 semanas) |
+| **Instituição / Curso** | FATEC MAUÁ |
+| **Semestre letivo** | 1 SEM 2027 |
+| **Carga horária** | 4 H/A SEMANAIS |
 | **Linguagem** | Python 3.12 ou superior |
 | **Ambientes** | Google Colab (principal) e VS Code com notebooks (laboratório) |
 | **Pré-requisito** | Lógica de programação / Algoritmos |
@@ -139,7 +139,7 @@ Todos gratuitos.
 - **Implementação própria:** quando o enunciado pedir, não usar as estruturas prontas do Python (`sort()`, `max()`, `dict` etc.).
 - **IA generativa:** permitida para tirar dúvidas e revisar conceitos. O código entregue deve ser compreendido e explicado pelo aluno.
 - **Plágio:** trabalhos idênticos recebem nota zero para todos os envolvidos.
-- **Comunicação:** _canal da turma a preencher_.
+- **Comunicação:** MICROSOFT TEAMS.
 
 ---
 
