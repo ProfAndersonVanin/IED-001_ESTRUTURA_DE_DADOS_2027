@@ -15,7 +15,7 @@ Ao final da semana, o aluno deverá ser capaz de:
 
 **Pré-requisito:** lógica de programação (algoritmos, variáveis, decisão e repetição) em qualquer linguagem.
 
-## Parte 1 – Apresentação da disciplina (30 min)
+## Parte 1 – Apresentação da disciplina
 
 **O que é estrutura de dados.** É a forma de organizar dados na memória para que as operações necessárias (inserir, remover, buscar, ordenar) sejam feitas de modo eficiente. Exemplos do cotidiano:
 
@@ -41,7 +41,7 @@ Ao final da semana, o aluno deverá ser capaz de:
 
 **Combinados.** Forma de entrega (link do Colab ou arquivo `.ipynb`), prazos, uso de IA generativa (permitido para tirar dúvidas, não para entregar código pronto sem entender) e canal de comunicação da turma.
 
-## Parte 2 – Ambiente de trabalho (20 min)
+## Parte 2 – Ambiente de trabalho
 
 **Google Colab (casa e laboratório com internet)**
 
@@ -66,7 +66,7 @@ print(f"Olá, {nome}! Bem-vinda à disciplina de Estruturas de Dados.")
 
 **Erros comuns nesta etapa:** executar uma célula sem ter executado as anteriores (`NameError`); editar o notebook do professor em vez da cópia; sessão do Colab expirada (basta reexecutar com **Ambiente de execução > Executar tudo**).
 
-## Parte 3 – Variáveis, tipos, entrada e saída, operadores (35 min)
+## Parte 3 – Variáveis, tipos, entrada e saída, operadores
 
 **Variáveis e tipos primitivos.** Em Python a variável é um nome que aponta para um objeto; o tipo é do objeto, não da variável (tipagem dinâmica). Esse ponto prepara a ideia de *referência*, essencial para listas ligadas.
 
